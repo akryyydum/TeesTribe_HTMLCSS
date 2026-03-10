@@ -1,0 +1,339 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Poppins;
+  animation: fade-up 0.5s;
+}
+@keyframes fade-down {
+  0%{
+  opacity: 0;
+  transform: translateY(30px) scale(0.9);
+  }
+  100% {
+  opacity : 1;
+  transform: translateY(0px) scale(1);
+  }
+}
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+  max-width: 100%;
+}
+header{
+  position: fixed;
+  top: 0; 
+  left: 0;
+  width: 100%;
+  padding: 10px 120px;
+  background: transparent;
+  backdrop-filter: blur(10px);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 100;
+}
+.TeesTribe{
+  font-size: 25px;
+  color: #f0f0f0;
+  text-decoration: none;
+  font-weight: 600;
+  margin-right: 250px; 
+}
+
+nav a {
+    
+  font-size: 18px;
+  color: #343231;
+  text-decoration: none;
+  font-weight: 500;
+  margin-left: 35px;
+  transition: .3s;
+}
+nav a:hover{
+  color: #0ef;
+}
+section{
+  min-height: 100vh;
+    color: #343231;
+  justify-content: center;
+  align-items: center;
+  background-color: #f0f0f0;
+}
+body{
+    background-color: #dccec9;
+    text-align: center;
+}
+.Home{
+    margin-top: 20px; 
+    display: flex;
+    background-image: url(Home.jpg);
+    background-repeat: no-repeat;
+    background-size: 1920px 1080px;
+    padding: 10px;
+    font-weight: 300;
+    font-size: 16px;
+    text-align: right;
+    gap: 100px;
+    
+}
+.Home  h1{
+  text-align: right;
+  margin-bottom: 10px;
+  font-size: 75px;
+  margin-right: 200px;
+}
+.Home p{
+    margin-left: 500px;
+    margin-right: 200px;
+    margin-bottom: 40px;
+}
+.Home button{
+  margin-left: 500px;
+  margin-right: 200px;
+  margin-bottom: 40px;
+  padding: 15px 32px;
+  font-size:30px;
+  border-radius: 50px;
+  font-family: Poppins;
+  color: #343231;
+  text-decoration: none;
+  transition-duration: 0.4s;
+}
+.Home button:hover {
+  background-color: #343231;
+  color: white;
+}
+@keyframes appear {
+  from{
+  opacity: 0;
+  scale:0.7; 
+}
+  to {
+  opacity: 1;
+  scale: 1;
+  }
+}
+ .About {
+  display: flex;
+  background-image: url(aboutbg.png);
+  flex-direction: column;
+  justify-content: center;
+  background-repeat: no-repeat;
+  background-size: 100% 110%;
+  align-items: center;
+  padding: 50px 20px;
+  font-size: 20px;
+  text-align: right;
+  gap: 20px;
+   
+ }
+ .About h1{
+  text-align: center;
+  font-size: 50px;
+  margin-right : 500px ;
+  animation: appear 5s linear;
+  animation-timeline: view();
+  animation-range: entry 0% cover 40%;
+ }
+ .About p{
+  margin-left: 100px ;
+  margin-right: 600px;
+  font-size: 16px;
+  text-align: justify;
+  animation: appear 5s linear;
+  animation-timeline: view();
+  animation-range: entry 0% cover 40%;
+ }
+  .Products{
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    
+  }
+  .Products h1 {
+    font-size: 4em;
+    color: #333;
+    text-align: center;
+    padding: 5px;
+    margin-top: 500px;
+    margin: 5px;
+    animation: appear 5s linear;
+    animation-timeline: view();
+    animation-range: entry 0% cover 40%;
+  }
+
+  .product-Title h1{
+    margin-top: 100px;
+
+  }
+  .product-header, .product-hoodie {
+    width: 100%;
+    margin-left: 350px;
+    margin-bottom:50px;
+    text-align: left; 
+    padding-left: 20px; 
+  }
+  .promotion-container{
+    display: flex;
+    justify-content: left;
+    gap: 10px;
+    flex-wrap: wrap;
+    animation: appear 5s linear;
+    animation-timeline: view();
+    animation-range: entry 0% cover 40%;
+  }
+  .promotion{
+    position: relative;
+    width: 1080px;
+    height: 600px;
+    background-color: transparent;
+    backdrop-filter: blur(10px);
+    overflow: hidden;
+    padding: 10px;
+    transition: background-color 0.3s, opacity 0.3s,  transform 0.3s;
+    text-align: left;
+    flex-direction: row;
+  }
+  .promotion img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    overflow: hidden;
+}
+  .hoodie-container, .shirt-cointainer  {
+    display: flex;
+    justify-content: left;
+    gap: 10px;
+    flex-wrap: wrap;
+    animation: appear 5s linear;
+    animation-timeline: view();
+    animation-range: entry 0% cover 40%;
+  }
+ 
+
+  .shirts, .hoodie{
+    position: relative;
+    width: 300px;
+    height: 475px;
+    background-color: transparent;
+    backdrop-filter: blur(10px);
+    overflow: hidden;
+    padding: 10px;
+    transition: background-color 0.3s, opacity 0.3s,  transform 0.3s;
+    text-align: left;
+  }
+  .shirts:hover, .hoodie:hover, .promotion:hover {
+    transform: scale(1.05);
+    background-color: #343231;
+    color: #dccec9;
+    opacity: 0.9;
+    font-weight:100;
+  }
+  .shirts img, .hoodie img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    overflow: hidden;
+}
+  .shirts button, .hoodie button, .promotion button{
+    width: 100%;
+    height: 30px;
+    transition-duration: 0.4s;
+  }
+  
+.shirts button:hover, .hoodie button:hover, .promotion button:hover {
+  background-color: #343231;
+  color: white;
+}
+
+.Contacts {
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 50px 20px;
+  font-size: 15px;
+  text-align: center;
+  gap: 20px;
+   
+ }
+ .infos{
+  text-align: justify;
+  display: flex;
+  flex-direction: row;
+  font-size: 15px;
+ }
+ .infos img{
+  align-items: center;
+  width: 80%;
+ }
+ .Contacts p{
+  margin-bottom: 50px;
+ }
+ .Contacts h1 {
+  font-size: 50px;
+  margin-top: 50px;
+ }
+
+ .Contacts a{
+  color: #333;
+ }
+ .form-container {
+  padding: 20px;
+  width: 100%;
+  max-width: 400px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.form-container label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.form-container input, .form-container textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+.form-container textarea {
+  height: 100px;
+  resize: vertical;
+}
+
+.form-container button {
+  width: 100%;
+  background-color: black;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.form-container button:hover {
+  background-color: #333;
+}
+footer{
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  padding: 10px;
+  text-align: center; 
+  padding: 10px; 
+  background-color: #2e2f30; 
+  color: #f0f0f0; 
+  margin-top: 20px; 
+  border-top: 5px solid #2e2f30; 
+
+}
